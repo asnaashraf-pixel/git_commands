@@ -1,10 +1,4 @@
+ # wap to return the length of each word from the text
 
-# git commands:-
-
-"""
-.git status
-git init :- to initialize the git current  directory
-git aad . :- all the untracked files into staging area
-git add <filename>
-
-"""
+text = "python is a programming language"
+{i:len(i) for i in text.split()}
